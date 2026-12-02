@@ -1,0 +1,101 @@
+/* CSS dùng chung cho trang chủ CSS-CoBan và trang danh sách Lab04.
+   Bảng màu lấy từ chính Lab 04: #213643 (xanh đen), #728B96 (xám xanh), #ED8030 (cam). */
+:root {
+  --navy: #213643;
+  --slate: #728B96;
+  --orange: #ED8030;
+  --cream: #FBF8F2;
+  --paper: #ffffff;
+  --ink: #1d2b33;
+  --muted: #5d7380;
+  --line: #e3e7ea;
+  --radius: 14px;
+  --shadow: 0 6px 24px rgba(33, 54, 67, .10);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body {
+  margin: 0;
+  font-family: Georgia, Cambria, "Times New Roman", serif;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--cream);
+}
+h1, h2, h3 { font-family: "Trebuchet MS", "Lucida Grande", Tahoma, sans-serif; line-height: 1.2; color: var(--navy); }
+a { color: #1d7fa0; }
+a:hover { color: var(--orange); }
+img { max-width: 100%; height: auto; }
+.wrap { width: min(1080px, 92%); margin-inline: auto; }
+.todo { color: #213643; background: #fff1b8; padding: 0 .3em; border-radius: 4px; font-weight: bold; }
+
+/* ---------- thanh điều hướng ---------- */
+.topbar { position: sticky; top: 0; z-index: 10; background: var(--navy); }
+.topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem 0; }
+.topbar .brand { color: #fff; font: bold 1.05rem "Trebuchet MS", sans-serif; text-decoration: none; }
+.topbar nav { display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; }
+.topbar nav a { color: #cfdbe1; text-decoration: none; font: .92rem "Trebuchet MS", sans-serif; padding: .2rem 0; border-bottom: 2px solid transparent; }
+.topbar nav a:hover { color: #fff; border-bottom-color: var(--orange); }
+
+/* ---------- hero ---------- */
+.hero { background: linear-gradient(135deg, var(--navy) 0%, #2f4b5b 100%); color: #fff; padding: 3.5rem 0; }
+.hero .wrap { display: grid; grid-template-columns: 200px 1fr; gap: 2.2rem; align-items: center; }
+.avatar { width: 200px; height: 200px; object-fit: cover; border-radius: 50%; border: 5px solid var(--orange); box-shadow: var(--shadow); }
+.hero .eyebrow { margin: 0 0 .4rem; color: #f3b27d; font: .8rem "Trebuchet MS", sans-serif; letter-spacing: .14em; text-transform: uppercase; }
+.hero h1 { color: #fff; margin: 0 0 .6rem; font-size: clamp(1.9rem, 4.5vw, 2.8rem); }
+.hero p { margin: .2rem 0; color: #dbe5ea; }
+.info { list-style: none; padding: 0; margin: 1rem 0 1.3rem; display: grid; gap: .25rem; }
+.info li { color: #fff; }
+.info strong { display: inline-block; min-width: 7.5em; color: #f3b27d; font-family: "Trebuchet MS", sans-serif; font-weight: normal; }
+.info a { color: #fff; }
+.btn { display: inline-block; padding: .65rem 1.3rem; border-radius: 999px; background: var(--orange); color: #fff; text-decoration: none; font: bold .95rem "Trebuchet MS", sans-serif; border: 2px solid var(--orange); transition: transform .15s, background .15s; }
+.btn:hover { background: #d96d1d; color: #fff; transform: translateY(-2px); }
+.btn.ghost { background: transparent; border-color: rgba(255,255,255,.55); margin-left: .5rem; }
+.btn.ghost:hover { background: rgba(255,255,255,.12); }
+
+/* ---------- các khối nội dung ---------- */
+section.block { padding: 3rem 0 1rem; }
+section.block > .wrap > h2 { font-size: 1.7rem; margin: 0 0 .4rem; padding-bottom: .5rem; border-bottom: 3px solid var(--orange); display: inline-block; }
+.lead { max-width: 70ch; color: var(--muted); }
+.grid { display: grid; gap: 1.2rem; margin-top: 1.5rem; }
+.grid.four { grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); }
+.grid.three { grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem; box-shadow: 0 2px 8px rgba(33,54,67,.05); transition: transform .18s, box-shadow .18s, border-color .18s; }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--orange); }
+.card .tag { display: inline-block; font: bold .75rem "Trebuchet MS", sans-serif; color: #fff; background: var(--slate); border-radius: 999px; padding: .15rem .7rem; }
+.card h3 { margin: .7rem 0 .3rem; font-size: 1.15rem; }
+.card p { margin: 0 0 .8rem; color: var(--muted); font-size: .95rem; }
+.card ul { list-style: none; margin: 0; padding: 0; }
+.card li + li { border-top: 1px dashed var(--line); }
+.card li a { display: block; padding: .45rem 0; text-decoration: none; font-size: .95rem; }
+.card li a:hover { padding-left: .35rem; }
+
+/* ---------- tự đánh giá ---------- */
+.reflection { background: var(--navy); color: #e6eef2; border-radius: var(--radius); padding: 1.8rem; margin-top: 1.5rem; box-shadow: var(--shadow); }
+.reflection p { margin: 0 0 .9rem; }
+.reflection p:last-child { margin: 0; }
+.reflection mark { background: rgba(237,128,48,.25); color: #ffd9bd; padding: 0 .25em; border-radius: 3px; }
+.shop { list-style: none; padding: 0; margin: 1.2rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.shop li { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 999px; padding: .2rem .85rem; font-size: .85rem; font-family: "Trebuchet MS", sans-serif; }
+
+/* ---------- trang danh sách Lab04 ---------- */
+.page-head { background: var(--navy); color: #fff; padding: 2.2rem 0; }
+.page-head h1 { color: #fff; margin: .2rem 0 .4rem; }
+.page-head p { margin: 0; color: #cfdbe1; }
+.page-head a { color: #f3b27d; }
+.ex-card { display: flex; flex-direction: column; }
+.ex-card .num { font: bold 2rem "Trebuchet MS", sans-serif; color: var(--orange); line-height: 1; }
+.ex-card .links { margin-top: auto; display: flex; flex-wrap: wrap; gap: .4rem 1rem; font-size: .9rem; font-family: "Trebuchet MS", sans-serif; }
+.ex-card h3 a { text-decoration: none; color: var(--navy); }
+.ex-card h3 a:hover { color: var(--orange); }
+
+footer.site { margin-top: 3.5rem; background: var(--navy); color: #b8c7cf; padding: 1.6rem 0; text-align: center; font-size: .9rem; }
+footer.site a { color: #f3b27d; }
+
+/* ---------- điện thoại ---------- */
+@media (max-width: 720px) {
+  .hero .wrap { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+  .info strong { display: block; min-width: 0; }
+  .btn.ghost { margin: .6rem 0 0; }
+  .topbar .wrap { flex-direction: column; align-items: flex-start; }
+}
