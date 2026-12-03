@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Võ Phạm Ngọc Hà – CSS Cơ Bản (Lab 04)</title>
+  <meta name="description" content="Bài thực hành CSS cơ bản Lab 04 – môn Phát triển ứng dụng thương mại điện tử.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Điều hướng chính">
+      <a class="brand" href="#top" aria-label="Về đầu trang">
+        <span class="brand-mark">VPNH</span>
+        <span class="brand-name">Ngọc Hà · CSS Cơ Bản</span>
+      </a>
+      <div class="nav-links">
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#exercise">Exercise</a>
+        <a href="#da-hoc">Đã học</a>
+        <a href="#tu-danh-gia">Tự đánh giá</a>
+        <a class="nav-cta" href="../index.html">Portfolio CV ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy rise">
+        <p class="eyebrow">Phát triển ứng dụng TMĐT · Chương 3: CSS</p>
+        <h1>Võ Phạm<br><span class="name-highlight">Ngọc Hà</span></h1>
+        <p class="hero-sub">Lab 04 · Introduction to CSS</p>
+        <ul class="info">
+          <li><span class="label">Mã số sinh viên</span> <span class="value">89244020034</span></li>
+          <li><span class="label">Lớp học phần</span> <span class="value">Phát triển ứng dụng TMĐT</span></li>
+          <li><span class="label">GitHub</span> <a class="value" href="https://github.com/vophamngocha313-prog">github.com/vophamngocha313-prog</a></li>
+          <li><span class="label">Repository</span> <a class="value" href="https://github.com/vophamngocha313-prog/Baitaptrenlop1NgocHa">Baitaptrenlop1NgocHa</a></li>
+        </ul>
+        <div class="actions">
+          <a class="button button-primary" href="#exercise">Xem các Exercise</a>
+          <a class="button button-secondary" href="Lab04/index.html">Danh sách Lab 04</a>
+          <a class="button button-yellow" href="../index.html">← Portfolio CV</a>
+        </div>
+      </div>
+      <div class="hero-art rise d2">
+        <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+        <div class="portrait-frame">
+          <img src="images/avatar.jpg" alt="Ảnh đại diện của Võ Phạm Ngọc Hà">
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap stats rise d3" aria-label="Tổng quan bài thực hành">
+      <div class="stat-card c-blue"><strong>13</strong><span>Exercise đã hoàn thành</span></div>
+      <div class="stat-card c-yellow"><strong>4</strong><span>nhóm bài thực hành</span></div>
+      <div class="stat-card c-pink"><strong>3</strong><span>cách viết CSS: inline, embedded, external</span></div>
+      <div class="stat-card c-white"><strong>HTML + CSS</strong><span>thuần, không dùng thư viện</span></div>
+    </section>
+
+    <section class="section-pad wrap" id="gioi-thieu">
+      <div class="section-heading">
+        <p class="eyebrow">01 / Giới thiệu</p>
+        <h2>Giới thiệu <em>bài thực hành.</em></h2>
+      </div>
+      <p class="lead-card">Lab 04 – Introduction to CSS gồm 13 Exercise xoay quanh trang chia sẻ ảnh du lịch “Share Your Travels”. Mục tiêu là biết dùng CSS để định dạng tài liệu HTML, dùng thành thạo các bộ chọn và nắm vững box model. CSS đóng vai trò tách phần nội dung (HTML) khỏi phần trình bày: nó quyết định màu sắc, khoảng cách, bố cục và độ dễ đọc, từ đó tạo nên trải nghiệm của người dùng trên website, đặc biệt quan trọng với các trang bán hàng.</p>
+    </section>
+
+    <section class="section-pad wrap" id="exercise">
+      <div class="section-heading">
+        <p class="eyebrow">02 / Danh sách bài tập</p>
+        <h2>Danh sách <em>Exercise.</em></h2>
+        <p class="section-subtitle">Bấm vào từng bài để xem kết quả. Mỗi bài có mã nguồn HTML và CSS riêng trong thư mục tương ứng.</p>
+      </div>
+      <div class="grid four">
+        <article class="card c-blue">
+          <span class="pill">Exercise 4.1 – 4.3</span>
+          <h3>Cách thêm CSS</h3>
+          <p>Adding Styles, Embedded Style Sheets, External Style Sheets</p>
+          <ul class="link-list">
+            <li><a href="Lab04/Exercise01/index.html">4.1 – Adding Styles</a></li>
+            <li><a href="Lab04/Exercise02/index.html">4.2 – Embedded Style Sheets</a></li>
+            <li><a href="Lab04/Exercise03/index.html">4.3 – External Style Sheets</a></li>
+          </ul>
+        </article>
+        <article class="card c-yellow">
+          <span class="pill">Exercise 4.4 – 4.7</span>
+          <h3>CSS Selectors</h3>
+          <p>Element/Class/ID, Attribute, Pseudo-class, Contextual</p>
+          <ul class="link-list">
+            <li><a href="Lab04/Exercise04/index.html">4.4 – Element, Class, and ID Selectors</a></li>
+            <li><a href="Lab04/Exercise05/index.html">4.5 – Attribute Selectors</a></li>
+            <li><a href="Lab04/Exercise06/index.html">4.6 – Pseudo Selectors and Lists</a></li>
+            <li><a href="Lab04/Exercise07/index.html">4.7 – Contextual Selectors</a></li>
+          </ul>
+        </article>
+        <article class="card c-pink">
+          <span class="pill">Exercise 4.8 – 4.10</span>
+          <h3>Cascade, Box Model, Background</h3>
+          <p>CSS Cascade, Borders/Margins/Padding, Background Style</p>
+          <ul class="link-list">
+            <li><a href="Lab04/Exercise08/index.html">4.8 – CSS Cascade</a></li>
+            <li><a href="Lab04/Exercise09/index.html">4.9 – Borders, Margins, and Padding</a></li>
+            <li><a href="Lab04/Exercise10/index.html">4.10 – Background Style</a></li>
+          </ul>
+        </article>
+        <article class="card c-white">
+          <span class="pill">Exercise 4.11 – 4.13</span>
+          <h3>Font và đoạn văn</h3>
+          <p>CSS Font Sizes, CSS Fonts, CSS Paragraphs</p>
+          <ul class="link-list">
+            <li><a href="Lab04/Exercise11/index.html">4.11 – CSS Font Sizes</a></li>
+            <li><a href="Lab04/Exercise12/index.html">4.12 – CSS Fonts</a></li>
+            <li><a href="Lab04/Exercise13/index.html">4.13 – CSS Paragraphs</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad wrap" id="da-hoc">
+      <div class="section-heading">
+        <p class="eyebrow">03 / Đã học được gì</p>
+        <h2>Kiến thức và <em>kỹ năng.</em></h2>
+      </div>
+      <div class="grid three">
+        <article class="card c-blue">
+          <span class="index">01</span>
+          <h3>Ba cách viết CSS</h3>
+          <p>Inline là thuộc tính style gắn thẳng vào thẻ (bài 4.1 em đổi h1 sang chữ đỏ, nền xám), embedded là khối &lt;style&gt; trong &lt;head&gt; (bài 4.2), external là file .css riêng nối bằng &lt;link&gt; (bài 4.3). Inline mạnh hơn embedded nên có thể đè lên nó, còn external tiện nhất khi nhiều trang dùng chung một giao diện.</p>
+          <div class="tags"><span>inline</span><span>embedded</span><span>external</span></div>
+        </article>
+        <article class="card c-yellow">
+          <span class="index">02</span>
+          <h3>Bộ chọn</h3>
+          <p>Em đã thực hành chọn theo id (#reviews), class (.first), thuộc tính ([title^="Calgary"]), trạng thái liên kết (a:hover) và quan hệ trong cây HTML (section &gt; p, h3 + p, h3 ~ p).</p>
+          <div class="tags"><span>#id</span><span>.class</span><span>[attr]</span><span>:hover</span></div>
+        </article>
+        <article class="card c-pink">
+          <span class="index">03</span>
+          <h3>Cascade và specificity</h3>
+          <p>Khi quy tắc xung đột thì id thắng class, class thắng thẻ; nếu cùng độ cụ thể thì quy tắc viết sau thắng. Kiểu chữ đặt ở body được phần tử con kế thừa, nhưng quy tắc đặt trực tiếp lên phần tử sẽ đè lên.</p>
+          <div class="tags"><span>cascade</span><span>specificity</span><span>kế thừa</span></div>
+        </article>
+        <article class="card c-yellow">
+          <span class="index">04</span>
+          <h3>Box model</h3>
+          <p>Mỗi phần tử gồm content, padding, border và margin. Em dùng CSS reset để xoá khoảng cách mặc định của trình duyệt, rồi tự đặt margin, padding, border cho thẻ figure.</p>
+          <div class="tags"><span>margin</span><span>border</span><span>padding</span><span>content</span></div>
+        </article>
+        <article class="card c-pink">
+          <span class="index">05</span>
+          <h3>Nền và sprite</h3>
+          <p>Em đổi màu nền, bo góc bằng border-radius, và cắt một biểu tượng từ ảnh sprite bằng background-position với giá trị âm (-120px -72px).</p>
+          <div class="tags"><span>background</span><span>border-radius</span><span>sprite</span></div>
+        </article>
+        <article class="card c-blue">
+          <span class="index">06</span>
+          <h3>Font và đoạn văn</h3>
+          <p>Dùng px cho trình duyệt cũ và rem cho trình duyệt mới, nhúng font Lobster và Lato từ Google Fonts, rồi chỉnh text-align, text-indent, line-height, text-transform, letter-spacing, text-shadow.</p>
+          <div class="tags"><span>px / rem</span><span>Google Fonts</span><span>text-shadow</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad wrap" id="tu-danh-gia">
+      <div class="section-heading">
+        <p class="eyebrow">04 / Nhìn lại</p>
+        <h2>Tự đánh giá <em>sau khi hoàn thành.</em></h2>
+      </div>
+      <div class="reflection">
+        <p>Lab 04 cho em thấy CSS quyết định diện mạo của cả trang web. Ở Exercise 4.2, style trong thẻ &lt;style&gt; không có tác dụng vì inline style vẫn còn; nhờ đó em hiểu cascade và specificity. Em cũng thích Exercise 4.10, nơi một ảnh sprite được cắt thành nhiều biểu tượng bằng background-position.</p>
+        <p>Exercise 4.8 là bài khó nhất với em vì phải đoán trước quy tắc nào thắng khi id, class và thẻ cùng nhắm vào một phần tử.</p>
+        <p>Trong thương mại điện tử, em có thể dùng CSS để làm thẻ sản phẩm có viền và hiệu ứng hover, nút mua hàng nổi bật, menu danh mục, khu vực đánh giá dễ đọc, và giữ màu sắc, khoảng cách, font chữ nhất quán giữa các trang. Em cần luyện thêm Flexbox, Grid và responsive để web đẹp trên điện thoại.</p>
+        <ul class="shop">
+          <li>Trang chủ</li><li>Chi tiết sản phẩm</li><li>Thẻ sản phẩm</li><li>Nút mua hàng</li><li>Menu và hover</li><li>Khu vực đánh giá</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#top">VPNH · Võ Phạm Ngọc Hà</a>
+    <p>© 2026 Bài thực hành CSS cơ bản · <a href="https://github.com/vophamngocha313-prog/Baitaptrenlop1NgocHa">GitHub Repository</a></p>
+    <a href="#top">Về đầu trang ↑</a>
+  </footer>
+</body>
+</html>
