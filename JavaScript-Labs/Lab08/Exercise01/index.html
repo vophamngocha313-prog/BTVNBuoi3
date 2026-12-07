@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+   <meta charset="utf-8">
+   <title>Exercise 8.1 – Enabling/Disabling JavaScript</title>
+   <link rel="stylesheet" type="text/css" href="../css/lab08.css" />
+</head>
+<body>
+<header>
+  <h1>Exercise 8.1 – Bật/tắt JavaScript</h1>
+</header>
+
+<p>Bật/tắt JavaScript trong trình duyệt rồi tải lại trang này để xem thông báo bên dưới thay đổi.</p>
+
+<!-- Nếu JavaScript BẬT: đoạn script bên dưới ghi dòng chữ này ra trang -->
+<h2 id="status" hidden></h2>
+<script>
+   var statusBox = document.getElementById("status");
+   statusBox.innerHTML = "You have JavaScript enabled";
+   statusBox.hidden = false;   // chỉ hiện dòng này khi JavaScript chạy được
+</script>
+
+<!-- Nếu JavaScript TẮT: trình duyệt hiển thị nội dung trong thẻ noscript -->
+<noscript><h2>You have JavaScript disabled</h2></noscript>
+</body>
+</html>

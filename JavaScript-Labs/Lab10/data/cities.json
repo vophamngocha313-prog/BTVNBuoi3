@@ -1,0 +1,10 @@
+[
+  {"id": 1, "name": "Ho Chi Minh City", "country": "Vietnam"},
+  {"id": 2, "name": "Hanoi", "country": "Vietnam"},
+  {"id": 3, "name": "Da Nang", "country": "Vietnam"},
+  {"id": 4, "name": "Can Tho", "country": "Vietnam"},
+  {"id": 5, "name": "Hue", "country": "Vietnam"},
+  {"id": 6, "name": "Calgary", "country": "Canada"},
+  {"id": 7, "name": "Florence", "country": "Italy"},
+  {"id": 8, "name": "Athens", "country": "Greece"}
+]
